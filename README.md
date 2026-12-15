@@ -2,7 +2,7 @@
 
 Estudante de programação, com foco em JavaScript, HTML, CSS e lógica de programação.
 
-Meu objetivo é criar automações financeiras e desenvolver soluções que simplifiquem operações específicas do dia a dia.
+Também tenho conhecimentos em Direito, Contabilidade e Seguros. Essa combinação orienta meu objetivo de criar automações financeiras e soluções que simplifiquem operações específicas do dia a dia.
 
 ## O que estou estudando
 
@@ -11,10 +11,18 @@ Meu objetivo é criar automações financeiras e desenvolver soluções que simp
 - Lógica de programação
 - Automação de tarefas e processos
 
+## Minha base de conhecimento
+
+- Direito
+- Contabilidade
+- Seguros
+- Processos e operações financeiras
+
 ## O que quero construir
 
 - Automações para organizar e facilitar operações financeiras.
 - Ferramentas simples para reduzir tarefas repetitivas.
+- Soluções que conectem tecnologia, processos e conhecimento de negócio.
 - Projetos práticos que resolvam problemas reais.
 
 ## Como estou evoluindo
@@ -25,7 +33,7 @@ Meu objetivo é criar automações financeiras e desenvolver soluções que simp
 
 ## Objetivo profissional
 
-Desenvolver soluções úteis, aprender continuamente e evoluir para atuar profissionalmente com desenvolvimento e automação.
+Desenvolver soluções úteis combinando programação com meus conhecimentos em Direito, Contabilidade e Seguros, especialmente em automação e simplificação de operações financeiras.
 
 ## Contato
 
