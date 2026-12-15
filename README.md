@@ -1,45 +1,26 @@
 # Olá, eu sou Lauro 👋
 
-Estudante de programação, com foco em JavaScript, HTML, CSS e lógica de programação.
+Sou estudante de **Ciências Contábeis** e **Gestão de Seguros**, com interesse em contabilidade, finanças, mercado segurador e processos empresariais.
 
-Também tenho conhecimentos em Direito, Contabilidade e Seguros. Essa combinação orienta meu objetivo de criar automações financeiras e soluções que simplifiquem operações específicas do dia a dia.
+Também estou começando a explorar tecnologia aplicada aos negócios. Atualmente, tenho contato introdutório com **HTML e CSS** — tecnologias de marcação e estilização utilizadas na construção de páginas web.
 
-## O que estou estudando
+## Formação e estudos
+- Ciências Contábeis
+- Gestão de Seguros
+- Introdução a HTML e CSS
 
-- JavaScript
-- HTML e CSS
-- Lógica de programação
-- Automação de tarefas e processos
+## Áreas de interesse
+- Contabilidade e controles financeiros
+- Seguros e operações do mercado segurador
+- Processos administrativos e financeiros
+- Tecnologia aplicada à organização e melhoria de processos
 
-## Minha base de conhecimento
-
-- Direito
-- Contabilidade
-- Seguros
-- Processos e operações financeiras
-
-## O que quero construir
-
-- Automações para organizar e facilitar operações financeiras.
-- Ferramentas simples para reduzir tarefas repetitivas.
-- Soluções que conectem tecnologia, processos e conhecimento de negócio.
-- Projetos práticos que resolvam problemas reais.
-
-## Como estou evoluindo
-
-- Transformando cada aprendizado em pequenos projetos.
-- Praticando código limpo, organização e documentação.
-- Construindo meu portfólio passo a passo, com consistência.
-
-## Objetivo profissional
-
-Desenvolver soluções úteis combinando programação com meus conhecimentos em Direito, Contabilidade e Seguros, especialmente em automação e simplificação de operações financeiras.
+## Objetivo
+Ampliar meus conhecimentos em contabilidade e seguros, desenvolvendo uma visão integrada dos processos financeiros e das ferramentas tecnológicas que podem apoiá-los.
 
 ## Contato
-
 - GitHub: [@LauroilisCtb](https://github.com/LauroilisCtb)
 - LinkedIn: [linkedin.com/in/lauroilis](https://www.linkedin.com/in/lauroilis)
 
 ---
-
-> Perfil em construção. Novos projetos serão adicionados conforme forem concluídos.
+> Perfil em construção. Este espaço reúne meus estudos, experiências e projetos.
