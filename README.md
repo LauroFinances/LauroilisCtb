@@ -38,6 +38,7 @@ Desenvolver soluções úteis combinando programação com meus conhecimentos em
 ## Contato
 
 - GitHub: [@LauroilisCtb](https://github.com/LauroilisCtb)
+- LinkedIn: [linkedin.com/in/lauroilis](https://www.linkedin.com/in/lauroilis)
 
 ---
 
