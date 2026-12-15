@@ -1,16 +1,29 @@
-## Hi there 👋
+# Olá, eu sou Lauro 👋
 
-<!--
-**LauroilisCtb/LauroilisCtb** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em construir soluções práticas com código, automação e dados.
 
-Here are some ideas to get you started:
+## Sobre mim
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- Transformo ideias em projetos úteis, organizados e fáceis de entender.
+- Estou construindo meu portfólio com foco em aprendizado contínuo e evolução constante.
+- Valorizo código limpo, documentação clara e soluções que resolvem problemas reais.
+
+## Atualmente
+
+- Desenvolvendo projetos pessoais para aplicar e consolidar meus conhecimentos.
+- Explorando novas ferramentas, boas práticas e formas melhores de automatizar tarefas.
+- Aberto a oportunidades profissionais e colaborações interessantes.
+
+## Objetivos
+
+- Criar projetos consistentes e bem documentados.
+- Evoluir como desenvolvedor a cada projeto.
+- Compartilhar aprendizados e contribuir com a comunidade.
+
+## Contato
+
+- GitHub: [@LauroilisCtb](https://github.com/LauroilisCtb)
+
+---
+
+> Este perfil está em evolução — novos projetos serão adicionados em breve.
