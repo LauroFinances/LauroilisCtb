@@ -1,24 +1,31 @@
 # Olá, eu sou Lauro 👋
 
-Desenvolvedor focado em construir soluções práticas com código, automação e dados.
+Estudante de programação, com foco em JavaScript, HTML, CSS e lógica de programação.
 
-## Sobre mim
+Meu objetivo é criar automações financeiras e desenvolver soluções que simplifiquem operações específicas do dia a dia.
 
-- Transformo ideias em projetos úteis, organizados e fáceis de entender.
-- Estou construindo meu portfólio com foco em aprendizado contínuo e evolução constante.
-- Valorizo código limpo, documentação clara e soluções que resolvem problemas reais.
+## O que estou estudando
 
-## Atualmente
+- JavaScript
+- HTML e CSS
+- Lógica de programação
+- Automação de tarefas e processos
 
-- Desenvolvendo projetos pessoais para aplicar e consolidar meus conhecimentos.
-- Explorando novas ferramentas, boas práticas e formas melhores de automatizar tarefas.
-- Aberto a oportunidades profissionais e colaborações interessantes.
+## O que quero construir
 
-## Objetivos
+- Automações para organizar e facilitar operações financeiras.
+- Ferramentas simples para reduzir tarefas repetitivas.
+- Projetos práticos que resolvam problemas reais.
 
-- Criar projetos consistentes e bem documentados.
-- Evoluir como desenvolvedor a cada projeto.
-- Compartilhar aprendizados e contribuir com a comunidade.
+## Como estou evoluindo
+
+- Transformando cada aprendizado em pequenos projetos.
+- Praticando código limpo, organização e documentação.
+- Construindo meu portfólio passo a passo, com consistência.
+
+## Objetivo profissional
+
+Desenvolver soluções úteis, aprender continuamente e evoluir para atuar profissionalmente com desenvolvimento e automação.
 
 ## Contato
 
@@ -26,4 +33,4 @@ Desenvolvedor focado em construir soluções práticas com código, automação 
 
 ---
 
-> Este perfil está em evolução — novos projetos serão adicionados em breve.
+> Perfil em construção. Novos projetos serão adicionados conforme forem concluídos.
